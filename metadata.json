@@ -1,0 +1,6 @@
+{
+  "name": "Akademický Recenzent",
+  "description": "Odborná kontrola seminárních a diplomových prací z klinické psychologie proti zdrojovým PDF dokumentům, diagnostickým manuálům a normě APA 7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
